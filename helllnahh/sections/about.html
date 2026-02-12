@@ -1,0 +1,171 @@
+<!-- ABOUT SECTION -->
+<div class="about-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>About Luxora Grand</h2>
+            <p>A Legacy of Excellence and Unparalleled Hospitality</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-grid">
+                <!-- Image Side -->
+                <div class="about-image reveal-left">
+                    <div class="image-wrapper card-3d">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80"
+                            alt="Luxury Hotel Lobby">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+
+                <!-- Text Side -->
+                <div class="about-text reveal-right">
+                    <h3 class="mb-md">Where Dreams Meet Reality</h3>
+                    <p class="mb-sm">
+                        Nestled in the heart of paradise, <strong class="gold-accent">Luxora Grand</strong> stands as a
+                        beacon of luxury and sophistication. For over three decades, we have been crafting unforgettable
+                        experiences for discerning travelers from around the world.
+                    </p>
+                    <p class="mb-md">
+                        Our commitment to excellence is reflected in every detail—from our meticulously designed suites
+                        to our world-class amenities and personalized service that anticipates your every need.
+                    </p>
+
+                    <!-- Features -->
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🏆</div>
+                            <div class="feature-content">
+                                <h4>Award-Winning</h4>
+                                <p>Recognized globally for excellence</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌟</div>
+                            <div class="feature-content">
+                                <h4>Premium Service</h4>
+                                <p>Personalized attention to detail</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌍</div>
+                            <div class="feature-content">
+                                <h4>Prime Location</h4>
+                                <p>Breathtaking views and accessibility</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">Discover More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .about-section {
+        background: linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+    }
+
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+        margin-top: 3rem;
+    }
+
+    .about-image {
+        position: relative;
+    }
+
+    .image-wrapper {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        display: block;
+        transition: transform var(--transition-slow);
+    }
+
+    .image-wrapper:hover img {
+        transform: scale(1.05);
+    }
+
+    .image-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(197, 160, 89, 0.1), transparent);
+        pointer-events: none;
+    }
+
+    .about-text h3 {
+        color: var(--color-gold);
+        margin-bottom: 1.5rem;
+    }
+
+    .about-text p {
+        line-height: 1.8;
+    }
+
+    .about-features {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .feature-item {
+        display: flex;
+        gap: 1.5rem;
+        align-items: flex-start;
+        padding: 1.5rem;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border);
+        border-radius: 15px;
+        transition: all var(--transition-normal);
+    }
+
+    .feature-item:hover {
+        background: rgba(255, 255, 255, 0.08);
+        transform: translateX(10px);
+        border-color: rgba(197, 160, 89, 0.3);
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+        line-height: 1;
+    }
+
+    .feature-content h4 {
+        font-size: 1.125rem;
+        margin-bottom: 0.25rem;
+        color: var(--color-text-primary);
+    }
+
+    .feature-content p {
+        font-size: 0.95rem;
+        color: var(--color-text-muted);
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .image-wrapper img {
+            height: 400px;
+        }
+    }
+</style>

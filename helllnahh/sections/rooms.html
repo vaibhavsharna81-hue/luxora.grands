@@ -1,0 +1,221 @@
+<!-- ROOMS & SUITES SECTION -->
+<div class="rooms-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Rooms & Suites</h2>
+            <p>Immerse Yourself in Luxury and Comfort</p>
+        </div>
+
+        <div class="rooms-grid">
+            <!-- Deluxe Room -->
+            <div class="room-card tilt-card glass-card reveal-scale stagger-1">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80"
+                        alt="Deluxe Room">
+                    <div class="room-badge">Popular</div>
+                </div>
+                <div class="room-content">
+                    <h3>Deluxe Room</h3>
+                    <p class="room-description">
+                        Elegant comfort with modern amenities and stunning city views.
+                    </p>
+                    <ul class="room-features">
+                        <li>🛏️ King-size bed</li>
+                        <li>🌆 City view</li>
+                        <li>📺 Smart TV</li>
+                        <li>☕ Coffee maker</li>
+                    </ul>
+                    <div class="room-footer">
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$299</span>
+                            <span class="price-period">/night</span>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Executive Suite -->
+            <div class="room-card tilt-card glass-card reveal-scale stagger-2">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=800&q=80"
+                        alt="Executive Suite">
+                    <div class="room-badge gold-badge">Premium</div>
+                </div>
+                <div class="room-content">
+                    <h3>Executive Suite</h3>
+                    <p class="room-description">
+                        Spacious luxury with separate living area and panoramic views.
+                    </p>
+                    <ul class="room-features">
+                        <li>🛏️ Master bedroom</li>
+                        <li>🛋️ Living room</li>
+                        <li>🌊 Ocean view</li>
+                        <li>🍾 Mini bar</li>
+                    </ul>
+                    <div class="room-footer">
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$599</span>
+                            <span class="price-period">/night</span>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Presidential Suite -->
+            <div class="room-card tilt-card glass-card reveal-scale stagger-3">
+                <div class="room-image">
+                    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80"
+                        alt="Presidential Suite">
+                    <div class="room-badge gold-badge">Exclusive</div>
+                </div>
+                <div class="room-content">
+                    <h3>Presidential Suite</h3>
+                    <p class="room-description">
+                        Ultimate luxury with private terrace and personalized butler service.
+                    </p>
+                    <ul class="room-features">
+                        <li>👑 2 Bedrooms</li>
+                        <li>🏊 Private pool</li>
+                        <li>🍽️ Dining room</li>
+                        <li>🤵 Butler service</li>
+                    </ul>
+                    <div class="room-footer">
+                        <div class="room-price">
+                            <span class="price-label">From</span>
+                            <span class="price-amount">$1,299</span>
+                            <span class="price-period">/night</span>
+                        </div>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .rooms-section {
+        background: var(--color-bg-secondary);
+    }
+
+    .rooms-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2.5rem;
+        margin-top: 3rem;
+    }
+
+    .room-card {
+        overflow: hidden;
+        transition: all var(--transition-normal);
+    }
+
+    .room-card:hover {
+        transform: translateY(-10px) translateZ(30px);
+        box-shadow: var(--shadow-xl);
+    }
+
+    .room-image {
+        position: relative;
+        overflow: hidden;
+        height: 280px;
+    }
+
+    .room-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-slow);
+    }
+
+    .room-card:hover .room-image img {
+        transform: scale(1.1);
+    }
+
+    .room-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: rgba(255, 255, 255, 0.9);
+        color: var(--color-bg-primary);
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.875rem;
+        font-weight: 600;
+    }
+
+    .gold-badge {
+        background: linear-gradient(135deg, var(--color-gold), var(--color-gold-light));
+    }
+
+    .room-content {
+        padding: 2rem;
+    }
+
+    .room-content h3 {
+        margin-bottom: 1rem;
+        color: var(--color-gold);
+    }
+
+    .room-description {
+        margin-bottom: 1.5rem;
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+    }
+
+    .room-features {
+        list-style: none;
+        margin-bottom: 1.5rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.75rem;
+    }
+
+    .room-features li {
+        font-size: 0.9rem;
+        color: var(--color-text-secondary);
+    }
+
+    .room-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--glass-border);
+    }
+
+    .room-price {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .price-label {
+        font-size: 0.75rem;
+        color: var(--color-text-muted);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .price-amount {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--color-gold);
+        font-family: var(--font-heading);
+        line-height: 1;
+    }
+
+    .price-period {
+        font-size: 0.875rem;
+        color: var(--color-text-muted);
+    }
+
+    @media (max-width: 768px) {
+        .rooms-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

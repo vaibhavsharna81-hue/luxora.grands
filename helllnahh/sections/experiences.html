@@ -1,0 +1,187 @@
+<!-- EXPERIENCES SECTION -->
+<div class="experiences-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Unique Experiences</h2>
+            <p>Create Unforgettable Memories</p>
+        </div>
+
+        <div class="experiences-container">
+            <!-- Large Featured Experience -->
+            <div class="experience-featured reveal-scale">
+                <div class="experience-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=1200&q=80"
+                        alt="Sunset Yacht Experience">
+                    <div class="experience-overlay"></div>
+                    <div class="experience-content">
+                        <h3>Private Yacht Sunset Cruise</h3>
+                        <p>Sail into the golden hour aboard our luxury yacht with champagne and gourmet canapés.</p>
+                        <a href="#contact" class="btn btn-primary">Reserve Experience</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid of Experiences -->
+            <div class="experiences-grid">
+                <div class="experience-card glass-card hover-lift reveal-left stagger-1">
+                    <div class="exp-icon">🏖️</div>
+                    <h4>Private Beach Access</h4>
+                    <p>Exclusive access to pristine beaches with personal cabana service.</p>
+                </div>
+
+                <div class="experience-card glass-card hover-lift reveal-right stagger-2">
+                    <div class="exp-icon">🍷</div>
+                    <h4>Wine Tasting Tours</h4>
+                    <p>Curated vineyard tours with sommelier-guided tastings.</p>
+                </div>
+
+                <div class="experience-card glass-card hover-lift reveal-left stagger-3">
+                    <div class="exp-icon">🎭</div>
+                    <h4>Cultural Excursions</h4>
+                    <p>Immersive local experiences and heritage site visits.</p>
+                </div>
+
+                <div class="experience-card glass-card hover-lift reveal-right stagger-4">
+                    <div class="exp-icon">🏌️</div>
+                    <h4>Championship Golf</h4>
+                    <p>Access to world-class golf courses with pro instruction.</p>
+                </div>
+
+                <div class="experience-card glass-card hover-lift reveal-left stagger-5">
+                    <div class="exp-icon">🎨</div>
+                    <h4>Art & Craft Workshops</h4>
+                    <p>Hands-on sessions with local artisans and artists.</p>
+                </div>
+
+                <div class="experience-card glass-card hover-lift reveal-right stagger-6">
+                    <div class="exp-icon">🚁</div>
+                    <h4>Helicopter Tours</h4>
+                    <p>Breathtaking aerial views of the coastline and mountains.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .experiences-section {
+        background: var(--color-bg-secondary);
+    }
+
+    .experiences-container {
+        margin-top: 3rem;
+    }
+
+    .experience-featured {
+        margin-bottom: 3rem;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: var(--shadow-xl);
+    }
+
+    .experience-image-wrapper {
+        position: relative;
+        height: 500px;
+        overflow: hidden;
+    }
+
+    .experience-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-slow);
+    }
+
+    .experience-featured:hover img {
+        transform: scale(1.05);
+    }
+
+    .experience-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top, rgba(10, 10, 10, 0.9), transparent);
+    }
+
+    .experience-content {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 3rem;
+        z-index: 2;
+    }
+
+    .experience-content h3 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        color: var(--color-gold);
+    }
+
+    .experience-content p {
+        font-size: 1.125rem;
+        margin-bottom: 2rem;
+        max-width: 600px;
+    }
+
+    .experiences-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .experience-card {
+        padding: 2rem;
+        text-align: center;
+        transition: all var(--transition-normal);
+    }
+
+    .experience-card:hover {
+        transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(197, 160, 89, 0.3);
+    }
+
+    .exp-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        display: inline-block;
+        transition: transform var(--transition-normal);
+    }
+
+    .experience-card:hover .exp-icon {
+        transform: scale(1.2) rotate(5deg);
+    }
+
+    .experience-card h4 {
+        color: var(--color-gold);
+        margin-bottom: 0.75rem;
+        font-size: 1.25rem;
+    }
+
+    .experience-card p {
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+        .experience-image-wrapper {
+            height: 400px;
+        }
+
+        .experience-content {
+            padding: 2rem;
+        }
+
+        .experience-content h3 {
+            font-size: 1.75rem;
+        }
+
+        .experiences-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

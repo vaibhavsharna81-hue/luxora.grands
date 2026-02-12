@@ -1,0 +1,300 @@
+/* ========================================
+   RESPONSIVE DESIGN
+   Luxora Grand - Mobile & Tablet Styles
+   ======================================== */
+
+/* ========================================
+   TABLET (1024px and below)
+   ======================================== */
+
+@media (max-width: 1024px) {
+    :root {
+        --spacing-lg: 3rem;
+        --spacing-xl: 4rem;
+    }
+
+    .nav-container {
+        padding: 1.25rem 1.5rem;
+    }
+
+    .nav-menu {
+        gap: 1.5rem;
+    }
+
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 5vw, 4rem);
+    }
+
+    h2 {
+        font-size: clamp(1.75rem, 4vw, 3rem);
+    }
+}
+
+/* ========================================
+   MOBILE LANDSCAPE & SMALL TABLET (768px and below)
+   ======================================== */
+
+@media (max-width: 768px) {
+    :root {
+        --spacing-md: 1.5rem;
+        --spacing-lg: 2.5rem;
+        --spacing-xl: 3rem;
+    }
+
+    /* Mobile Navigation */
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: rgba(10, 10, 10, 0.98);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 3rem;
+        gap: 2rem;
+        transition: left 0.4s ease;
+        z-index: 999;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-link {
+        font-size: 1.25rem;
+    }
+
+    .cta-button {
+        margin-top: 2rem;
+    }
+
+    /* Hamburger Animation */
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+
+    /* Grid Adjustments */
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    /* Reduce 3D effects on mobile for performance */
+    .card-3d:hover {
+        transform: translateZ(10px);
+    }
+
+    .tilt-card:hover {
+        transform: translateZ(15px);
+    }
+
+    /* Typography */
+    h1 {
+        font-size: clamp(1.75rem, 8vw, 3rem);
+    }
+
+    h2 {
+        font-size: clamp(1.5rem, 6vw, 2.5rem);
+    }
+
+    h3 {
+        font-size: clamp(1.25rem, 5vw, 2rem);
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    /* Button Sizing */
+    .btn {
+        padding: 0.875rem 2rem;
+        font-size: 0.95rem;
+    }
+
+    /* Container Padding */
+    .container {
+        padding: 0 1.25rem;
+    }
+
+    .section-padding {
+        padding: 3rem 0;
+    }
+}
+
+/* ========================================
+   MOBILE PORTRAIT (480px and below)
+   ======================================== */
+
+@media (max-width: 480px) {
+    :root {
+        --spacing-sm: 0.75rem;
+        --spacing-md: 1.25rem;
+        --spacing-lg: 2rem;
+        --spacing-xl: 2.5rem;
+    }
+
+    .nav-container {
+        padding: 1rem 1rem;
+    }
+
+    .logo-text {
+        font-size: 1.25rem;
+    }
+
+    .container {
+        padding: 0 1rem;
+    }
+
+    h1 {
+        font-size: clamp(1.5rem, 10vw, 2.5rem);
+    }
+
+    h2 {
+        font-size: clamp(1.25rem, 8vw, 2rem);
+    }
+
+    h3 {
+        font-size: clamp(1.125rem, 6vw, 1.75rem);
+    }
+
+    p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+
+    .cta-button {
+        padding: 0.625rem 1.5rem;
+        font-size: 0.875rem;
+    }
+
+    .section-padding {
+        padding: 2.5rem 0;
+    }
+
+    /* Disable complex 3D on very small screens */
+    .card-3d,
+    .tilt-card {
+        transform: none !important;
+    }
+
+    .card-3d:hover,
+    .tilt-card:hover {
+        transform: translateY(-5px) !important;
+    }
+}
+
+/* ========================================
+   GRID SYSTEM RESPONSIVE
+   ======================================== */
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   UTILITY RESPONSIVE CLASSES
+   ======================================== */
+
+@media (max-width: 768px) {
+    .hide-mobile {
+        display: none !important;
+    }
+
+    .text-center-mobile {
+        text-align: center;
+    }
+
+    .full-width-mobile {
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) {
+    .hide-desktop {
+        display: none !important;
+    }
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS FOR MOBILE
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    /* Reduce animation complexity */
+    * {
+        animation-duration: 0.5s !important;
+    }
+
+    /* Simplify shadows */
+    .depth-shadow-lg,
+    .depth-shadow-md {
+        box-shadow: var(--shadow-sm);
+    }
+
+    /* Reduce blur for performance */
+    .glass-card,
+    .glass-nav {
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+    }
+}

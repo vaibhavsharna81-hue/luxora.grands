@@ -1,0 +1,182 @@
+<!-- GALLERY SECTION -->
+<div class="gallery-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Gallery</h2>
+            <p>A Visual Journey Through Luxury</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Gallery Item 1 -->
+            <div class="gallery-item reveal-scale stagger-1">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80"
+                        alt="Hotel Exterior">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Grand Entrance</h4>
+                            <p>Architectural Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="gallery-item reveal-scale stagger-2">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=800&q=80"
+                        alt="Infinity Pool">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Infinity Pool</h4>
+                            <p>Rooftop Paradise</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="gallery-item reveal-scale stagger-3">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80" alt="Restaurant">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Fine Dining</h4>
+                            <p>Culinary Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="gallery-item reveal-scale stagger-4">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80" alt="Spa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Luxury Spa</h4>
+                            <p>Wellness Sanctuary</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 5 -->
+            <div class="gallery-item reveal-scale stagger-5">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&q=80" alt="Ballroom">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Grand Ballroom</h4>
+                            <p>Event Perfection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery Item 6 -->
+            <div class="gallery-item reveal-scale stagger-6">
+                <div class="gallery-image-wrapper card-3d">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80" alt="Sunset View">
+                    <div class="gallery-overlay">
+                        <div class="gallery-caption">
+                            <h4>Sunset Views</h4>
+                            <p>Breathtaking Moments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .gallery-section {
+        background: linear-gradient(180deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 20px;
+        aspect-ratio: 4/3;
+    }
+
+    .gallery-image-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 20px;
+        box-shadow: var(--shadow-lg);
+        transition: all var(--transition-normal);
+    }
+
+    .gallery-image-wrapper:hover {
+        transform: translateY(-10px) translateZ(20px);
+        box-shadow: var(--shadow-xl);
+    }
+
+    .gallery-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-slow);
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.15);
+    }
+
+    .gallery-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top, rgba(10, 10, 10, 0.9), transparent);
+        opacity: 0;
+        transition: opacity var(--transition-normal);
+        display: flex;
+        align-items: flex-end;
+        padding: 2rem;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+        opacity: 1;
+    }
+
+    .gallery-caption {
+        transform: translateY(20px);
+        transition: transform var(--transition-normal);
+    }
+
+    .gallery-item:hover .gallery-caption {
+        transform: translateY(0);
+    }
+
+    .gallery-caption h4 {
+        color: var(--color-gold);
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .gallery-caption p {
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+        .gallery-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+    }
+</style>

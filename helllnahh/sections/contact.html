@@ -1,0 +1,290 @@
+<!-- CONTACT SECTION -->
+<div class="contact-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Contact Us</h2>
+            <p>Begin Your Luxurious Journey</p>
+        </div>
+
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper reveal-left">
+                <form id="contactForm" class="contact-form glass-card">
+                    <h3 class="form-title">Send Us a Message</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkIn">Check-in Date</label>
+                            <input type="date" id="checkIn" name="checkIn">
+                        </div>
+                        <div class="form-group">
+                            <label for="checkOut">Check-out Date</label>
+                            <input type="date" id="checkOut" name="checkOut">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests">
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5+ Guests</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Special Requests</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Tell us about your preferences..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-wrapper reveal-right">
+                <div class="contact-info glass-card">
+                    <h3>Get in Touch</h3>
+                    <p class="contact-intro">
+                        Our concierge team is available 24/7 to assist with reservations and answer any questions.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-content">
+                                <h4>Address</h4>
+                                <p>1 Luxury Boulevard<br>Paradise Island, PI 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-content">
+                                <h4>Phone</h4>
+                                <p>+1 (800) LUXORA-1<br>+1 (800) 589-6721</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-content">
+                                <h4>Email</h4>
+                                <p>reservations@luxoragrand.com<br>concierge@luxoragrand.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div class="contact-content">
+                                <h4>Hours</h4>
+                                <p>24/7 Concierge Service<br>Always Available</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📷</a>
+                            <a href="#" class="social-icon">🐦</a>
+                            <a href="#" class="social-icon">💼</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .contact-section {
+        background: var(--color-bg-secondary);
+    }
+
+    .contact-container {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 3rem;
+        margin-top: 3rem;
+    }
+
+    /* Contact Form */
+    .contact-form {
+        padding: 2.5rem;
+    }
+
+    .form-title {
+        color: var(--color-gold);
+        margin-bottom: 2rem;
+        font-size: 1.75rem;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .form-group {
+        margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+        font-weight: 500;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        padding: 0.875rem 1rem;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        border-radius: 10px;
+        color: var(--color-text-primary);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        transition: all var(--transition-fast);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+        outline: none;
+        border-color: var(--color-gold);
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .form-group textarea {
+        resize: vertical;
+    }
+
+    .btn-full {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    /* Contact Info */
+    .contact-info {
+        padding: 2.5rem;
+    }
+
+    .contact-info h3 {
+        color: var(--color-gold);
+        margin-bottom: 1rem;
+        font-size: 1.75rem;
+    }
+
+    .contact-intro {
+        margin-bottom: 2rem;
+        color: var(--color-text-secondary);
+        line-height: 1.7;
+    }
+
+    .contact-details {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .contact-item {
+        display: flex;
+        gap: 1.25rem;
+        align-items: flex-start;
+    }
+
+    .contact-icon {
+        font-size: 2rem;
+        line-height: 1;
+    }
+
+    .contact-content h4 {
+        color: var(--color-text-primary);
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .contact-content p {
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    .social-links {
+        padding-top: 2rem;
+        border-top: 1px solid var(--glass-border);
+    }
+
+    .social-links h4 {
+        color: var(--color-text-primary);
+        margin-bottom: 1rem;
+    }
+
+    .social-icons {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        border-radius: 10px;
+        font-size: 1.5rem;
+        text-decoration: none;
+        transition: all var(--transition-normal);
+    }
+
+    .social-icon:hover {
+        background: var(--color-gold);
+        border-color: var(--color-gold);
+        transform: translateY(-3px);
+    }
+
+    @media (max-width: 768px) {
+        .contact-container {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .form-row {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

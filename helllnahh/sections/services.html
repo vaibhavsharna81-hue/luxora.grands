@@ -1,0 +1,181 @@
+<!-- SERVICES SECTION -->
+<div class="services-section section-padding">
+    <div class="container">
+        <div class="section-title reveal">
+            <h2>Premium Services</h2>
+            <p>Exceptional Amenities Tailored to Your Desires</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Spa & Wellness -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-1">
+                <div class="service-icon">💆</div>
+                <h3>Spa & Wellness</h3>
+                <p>
+                    Rejuvenate your body and mind at our world-class spa featuring therapeutic treatments, sauna, and
+                    meditation rooms.
+                </p>
+                <ul class="service-list">
+                    <li>Massage therapy</li>
+                    <li>Facial treatments</li>
+                    <li>Yoga & meditation</li>
+                    <li>Sauna & steam room</li>
+                </ul>
+            </div>
+
+            <!-- Fine Dining -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-2">
+                <div class="service-icon">🍽️</div>
+                <h3>Fine Dining</h3>
+                <p>
+                    Savor exquisite cuisine crafted by Michelin-starred chefs in our signature restaurants and rooftop
+                    bar.
+                </p>
+                <ul class="service-list">
+                    <li>3 Signature restaurants</li>
+                    <li>Rooftop sky bar</li>
+                    <li>24/7 room service</li>
+                    <li>Private dining</li>
+                </ul>
+            </div>
+
+            <!-- Concierge Services -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-3">
+                <div class="service-icon">🎩</div>
+                <h3>Concierge Services</h3>
+                <p>
+                    Our dedicated concierge team is available 24/7 to fulfill your every request and curate unique
+                    experiences.
+                </p>
+                <ul class="service-list">
+                    <li>Personal assistance</li>
+                    <li>Event planning</li>
+                    <li>Tour arrangements</li>
+                    <li>VIP reservations</li>
+                </ul>
+            </div>
+
+            <!-- Fitness Center -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-4">
+                <div class="service-icon">💪</div>
+                <h3>Fitness Center</h3>
+                <p>
+                    State-of-the-art fitness facilities with personal trainers, Olympic pool, and tennis courts.
+                </p>
+                <ul class="service-list">
+                    <li>Modern gym equipment</li>
+                    <li>Personal trainers</li>
+                    <li>Olympic-size pool</li>
+                    <li>Tennis & squash courts</li>
+                </ul>
+            </div>
+
+            <!-- Business Center -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-5">
+                <div class="service-icon">💼</div>
+                <h3>Business Center</h3>
+                <p>
+                    Fully equipped business facilities and meeting rooms with cutting-edge technology for corporate
+                    travelers.
+                </p>
+                <ul class="service-list">
+                    <li>Meeting rooms</li>
+                    <li>Conference halls</li>
+                    <li>High-speed internet</li>
+                    <li>Secretarial services</li>
+                </ul>
+            </div>
+
+            <!-- Transportation -->
+            <div class="service-card glass-card hover-lift reveal-scale stagger-6">
+                <div class="service-icon">🚗</div>
+                <h3>Transportation</h3>
+                <p>
+                    Luxury airport transfers, chauffeur services, and exotic car rentals for your convenience.
+                </p>
+                <ul class="service-list">
+                    <li>Airport transfers</li>
+                    <li>Chauffeur service</li>
+                    <li>Luxury car rental</li>
+                    <li>Helicopter tours</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .services-section {
+        background: linear-gradient(180deg, var(--color-bg-secondary) 0%, var(--color-bg-primary) 100%);
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .service-card {
+        padding: 2.5rem;
+        text-align: center;
+        transition: all var(--transition-normal);
+    }
+
+    .service-card:hover {
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(197, 160, 89, 0.3);
+    }
+
+    .service-icon {
+        font-size: 4rem;
+        margin-bottom: 1.5rem;
+        display: inline-block;
+        transition: transform var(--transition-normal);
+    }
+
+    .service-card:hover .service-icon {
+        transform: scale(1.1) rotateY(360deg);
+    }
+
+    .service-card h3 {
+        color: var(--color-gold);
+        margin-bottom: 1rem;
+        font-size: 1.5rem;
+    }
+
+    .service-card p {
+        margin-bottom: 1.5rem;
+        color: var(--color-text-secondary);
+        line-height: 1.7;
+    }
+
+    .service-list {
+        list-style: none;
+        text-align: left;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    .service-list li {
+        padding: 0.5rem 0;
+        color: var(--color-text-secondary);
+        font-size: 0.95rem;
+        position: relative;
+        padding-left: 1.5rem;
+    }
+
+    .service-list li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: var(--color-gold);
+        font-weight: bold;
+    }
+
+    @media (max-width: 768px) {
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

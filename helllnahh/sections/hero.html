@@ -1,0 +1,207 @@
+<!-- HERO SECTION - Cinematic 3D Parallax -->
+<div class="hero-section" id="heroSection">
+    <!-- Parallax Background Layers -->
+    <div class="hero-bg" data-layer="0.2">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&q=80" alt="Luxury Hotel"
+            class="hero-bg-image">
+        <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content container">
+        <div class="hero-text" data-layer="0.1">
+            <h1 class="hero-title text-3d animate-fadeInUp">
+                Welcome to <br>
+                <span class="gold-accent">LUXORA GRAND</span>
+            </h1>
+            <p class="hero-subtitle animate-fadeInUp stagger-2">
+                Where Luxury Meets Timeless Elegance
+            </p>
+            <div class="hero-buttons animate-fadeInUp stagger-3">
+                <a href="#rooms" class="btn btn-primary">Explore Rooms</a>
+                <a href="#contact" class="btn btn-outline">Book Your Stay</a>
+            </div>
+        </div>
+
+        <!-- Floating Stats Cards -->
+        <div class="hero-stats">
+            <div class="stat-card glass-card float-element animate-fadeInLeft stagger-4">
+                <h3 class="gold-accent">150+</h3>
+                <p>Luxury Suites</p>
+            </div>
+            <div class="stat-card glass-card float-element animate-fadeInRight stagger-5">
+                <h3 class="gold-accent">5★</h3>
+                <p>Premium Service</p>
+            </div>
+            <div class="stat-card glass-card float-element animate-fadeInLeft stagger-6">
+                <h3 class="gold-accent">24/7</h3>
+                <p>Concierge</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator animate-fadeIn">
+        <div class="scroll-mouse"></div>
+        <p>Scroll to Explore</p>
+    </div>
+</div>
+
+<style>
+    /* Hero Section Styles */
+    .hero-section {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        perspective: 1000px;
+    }
+
+    .hero-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+    }
+
+    .hero-bg-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.4);
+    }
+
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(10, 10, 10, 0.7), rgba(15, 23, 42, 0.8));
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .hero-title {
+        margin-bottom: 1.5rem;
+        line-height: 1.1;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1.125rem, 2vw, 1.5rem);
+        margin-bottom: 3rem;
+        color: var(--color-text-secondary);
+        font-weight: 300;
+        letter-spacing: 1px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Hero Stats */
+    .hero-stats {
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        margin-top: 4rem;
+        flex-wrap: wrap;
+    }
+
+    .stat-card {
+        min-width: 150px;
+        text-align: center;
+        padding: 1.5rem;
+        transition: all var(--transition-normal);
+    }
+
+    .stat-card h3 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-card p {
+        font-size: 0.95rem;
+        color: var(--color-text-muted);
+    }
+
+    .stat-card:hover {
+        transform: translateY(-10px) translateZ(20px);
+    }
+
+    /* Scroll Indicator */
+    .scroll-indicator {
+        position: absolute;
+        bottom: 3rem;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        color: var(--color-text-muted);
+        font-size: 0.875rem;
+        letter-spacing: 1px;
+    }
+
+    .scroll-mouse {
+        width: 24px;
+        height: 40px;
+        border: 2px solid var(--color-gold);
+        border-radius: 20px;
+        margin: 0 auto 0.5rem;
+        position: relative;
+    }
+
+    .scroll-mouse::before {
+        content: '';
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 4px;
+        height: 8px;
+        background: var(--color-gold);
+        border-radius: 2px;
+        animation: scroll-down 2s infinite;
+    }
+
+    @keyframes scroll-down {
+
+        0%,
+        100% {
+            opacity: 0;
+            top: 8px;
+        }
+
+        50% {
+            opacity: 1;
+            top: 16px;
+        }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .hero-stats {
+            gap: 1rem;
+        }
+
+        .stat-card {
+            min-width: 120px;
+            padding: 1rem;
+        }
+
+        .stat-card h3 {
+            font-size: 2rem;
+        }
+    }
+</style>
